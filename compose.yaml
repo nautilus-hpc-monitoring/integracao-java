@@ -6,5 +6,5 @@ services:
     env_file: .env
     environment:
       TZ: America/Sao_Paulo
-      RELATORIO_INTERVALO_MINUTOS: "60"
+      RELATORIO_INTERVALO_MINUTOS: "5"
     stop_grace_period: 30s

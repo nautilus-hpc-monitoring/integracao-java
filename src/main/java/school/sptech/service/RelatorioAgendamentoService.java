@@ -14,7 +14,7 @@ public class RelatorioAgendamentoService implements AutoCloseable {
 
     static final ZoneId ZONA = ZoneId.of("America/Sao_Paulo");
     private static final int LOOKBACK_PADRAO = 3;
-    private static final int INTERVALO_PADRAO_MINUTOS = 1;
+    private static final int INTERVALO_PADRAO_MINUTOS = 5;
 
     private final RelatorioDiarioService relatorios;
     private final ScheduledExecutorService executor;
